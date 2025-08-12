@@ -105,4 +105,10 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
     Reflexões e mensagens de motivação
 
-    Práticas de bem-estar e saúde mental (ex: meditação, autocuidado)
+    Práticas de bem-estar e saúde mental (ex: meditação, autocuidado).
+
+
+
+**Obrigatório: **todo post público deve incluir a tag principal #Diabetes (ou variação por idioma).
+
+**Categorias (tags secundárias sugeridas)**: #Dúvidas, #Medicamentos, #Alimentação, #Profissionais, #Eventos, #Receitas, #Tecnologia, #Relato, #Grupos, #Humor, #BemEstar.
