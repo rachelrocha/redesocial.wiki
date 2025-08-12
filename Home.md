@@ -6,7 +6,10 @@ A fim de ter uma interação com outros pacientes, visando sanar dúvidas, compa
 
 -> Cases 
 
-O paciente que tem Diabetes, poderá fazer postagens relacionados ao Diabetes (precisa ser restrito ao Diabetes- #para indentificar essa condição)
+O paciente que tem Diabetes, poderá fazer postagens relacionados ao Diabetes (precisa ser restrito ao Diabetes- #para indentificar essa condição).
+
+-----Como toda rede social, o usuario podera curtir, comentar, compartilhar as postagens, seguindo regras necessarias para moderaco ------
+
 Postagens que serão permitidas visando ser uma plataforma de partilhamento de conhecimento:
 
 ✅ Tipos de postagens permitidas:
