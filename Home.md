@@ -112,3 +112,54 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 **Obrigatório: **todo post público deve incluir a tag principal #Diabetes (ou variação por idioma).
 
 **Categorias (tags secundárias sugeridas)**: #Dúvidas, #Medicamentos, #Alimentação, #Profissionais, #Eventos, #Receitas, #Tecnologia, #Relato, #Grupos, #Humor, #BemEstar.
+
+
+
+
+### ##### Sistema de perguntas e respostas (Q&A)
+
+- > Fluxo de funcionamento:
+
+Usuário cria uma pergunta
+
+-Campo de título (curto e direto).
+
+-Campo de descrição (com mais detalhes).
+
+-Obrigatório escolher categoria/tag:#Hipoglicemia #Insulina #Alimentação #PéDiabético, etc.
+
+-Opção de anexar imagens (ex.: foto de refeição, print do monitor de glicemia).
+
+-Sugestão de posts similares (para evitar duplicação).
+
+# Outros usuários respondem
+
+Cada resposta pode ter: Texto, Links, imagens, possibilidade de editar a própria resposta para corrigir ou atualizar.
+
+Sistema de votos (Pra tentar gerar gamificacao) :
+
+Botões 👍 / 👎 (ou só 👍 para evitar negatividade excessiva).
+
+Mais votos = resposta sobe na lista.
+
+- >Algoritmo pode priorizar respostas de usuários verificados em saúde.
+
+# **Resposta aceita**
+
+Autor da pergunta pode marcar uma como “Melhor resposta” (destaque visual).
+
+Comunidade pode “marcar como útil” para dar mais relevância.
+
+**Pontuação **
+
+Cada voto positivo: +5 pontos.
+
+Resposta aceita: +15 pontos.
+
+Badges por marcos:
+
+“Respondedor Iniciante” (1 resposta aceita).
+
+“Especialista” (10 respostas aceitas).
+
+“Mentor da Comunidade” (100 votos positivos).
