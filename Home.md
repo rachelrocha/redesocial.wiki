@@ -116,7 +116,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
 
 
-### ##### Sistema de perguntas e respostas (Q&A)
+# ### ##### Sistema de perguntas e respostas (Q&A)
 
 - > Fluxo de funcionamento:
 
@@ -132,7 +132,7 @@ Usuário cria uma pergunta
 
 -Sugestão de posts similares (para evitar duplicação).
 
-# Outros usuários respondem
+### # Outros usuários respondem
 
 Cada resposta pode ter: Texto, Links, imagens, possibilidade de editar a própria resposta para corrigir ou atualizar.
 
@@ -144,13 +144,13 @@ Mais votos = resposta sobe na lista.
 
 - >Algoritmo pode priorizar respostas de usuários verificados em saúde.
 
-# **Resposta aceita**
+### # **Resposta aceita**
 
 Autor da pergunta pode marcar uma como “Melhor resposta” (destaque visual).
 
 Comunidade pode “marcar como útil” para dar mais relevância.
 
-**Pontuação **
+### **Pontuação **
 
 Cada voto positivo: +5 pontos.
 
