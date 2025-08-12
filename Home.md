@@ -11,7 +11,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
 ✅ Tipos de postagens permitidas:
 
-**    Dúvidas sobre Diabetes**
+**# **    Dúvidas sobre Diabetes****
 
         Sintomas, tratamentos, tipos (tipo 1, tipo 2, LADA, gestacional)
 
@@ -21,7 +21,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Cuidados com alimentação e contagem de carboidratos
 
-    Indicação e busca por profissionais de saúde
+**#     Indicação e busca por profissionais de saúde**
 
         Médicos endocrinologistas
 
@@ -31,7 +31,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Fisioterapeutas que atendem pacientes com complicações como o pé diabético
 
-    Divulgação de serviços gratuitos
+**#     Divulgação de serviços gratuitos**
 
         Atendimentos em unidades de saúde pública
 
@@ -41,7 +41,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Cursos de educação em saúde voltados para o Diabetes
 
-    Compartilhamento de eventos e atividades
+**#     Compartilhamento de eventos e atividades**
 
         Encontros presenciais ou online de pessoas com Diabetes
 
@@ -51,7 +51,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Webinários, palestras e lives com especialistas
 
-📌 Outras situações que os usuários poderão compartilhar:
+**# 📌 Outras situações que os usuários poderão compartilhar:**
 
     Relatos de experiência pessoal
 
@@ -63,7 +63,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Adaptação da alimentação no dia a dia
 
-    Troca de receitas e dicas de alimentação
+**#     Troca de receitas e dicas de alimentação**
 
         Receitas com baixo índice glicêmico
 
@@ -71,7 +71,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Dicas para lidar com desejos por doces de forma equilibrada
 
-    Compartilhamento de tecnologias úteis
+   **#  Compartilhamento de tecnologias úteis**
 
         Aplicativos para controle de glicemia
 
@@ -79,7 +79,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Experiências com o uso da bomba de insulina
 
-    Alertas e orientações entre pares
+   **#  Alertas e orientações entre pares**
 
         Como agir em caso de hipoglicemia ou hiperglicemia
 
@@ -87,7 +87,7 @@ Postagens que serão permitidas visando ser uma plataforma de partilhamento de c
 
         Dicas de como conversar sobre Diabetes com amigos, família e trabalho
 
-    Grupos de apoio por perfil
+**#     Grupos de apoio por perfil**
 
         Diabetes tipo 1
 
